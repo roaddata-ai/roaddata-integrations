@@ -1,0 +1,27 @@
+WARNING: cannot parse georeference: ''. Using default values. 
+WARNING: No InMemoryMap cache found. Setting up local map. This may take a while... 
+Preparing scenario: Cyclist or two-wheeler in our path (sc_3ebeafb59c), New York City
+ScenarioManager: Running scenario Cyclist or two-wheeler in our path (sc_3ebeafb59c), New York City
+SRTICK n 1 game 0.05 s wall 0.0 s tick 0.010 s status Status.RUNNING running True actors 13
+SRTICK n 2 game 0.10 s wall 0.0 s tick 0.006 s status Status.RUNNING running True actors 13
+SRTICK n 3 game 0.15 s wall 0.0 s tick 0.014 s status Status.RUNNING running True actors 13
+SRTICK n 20 game 1.00 s wall 0.1 s tick 0.005 s status Status.RUNNING running True actors 13
+SRTICK n 40 game 2.00 s wall 0.3 s tick 0.039 s status Status.RUNNING running True actors 13
+SRTICK n 60 game 3.00 s wall 0.4 s tick 0.005 s status Status.RUNNING running True actors 13
+SRTICK n 80 game 4.00 s wall 0.5 s tick 0.005 s status Status.RUNNING running True actors 13
+SRTICK n 100 game 5.00 s wall 0.6 s tick 0.005 s status Status.RUNNING running True actors 13
+SRTICK n 120 game 6.00 s wall 0.7 s tick 0.005 s status Status.RUNNING running True actors 13
+SRTICK n 140 game 7.00 s wall 0.8 s tick 0.005 s status Status.RUNNING running True actors 13
+SRTICK n 160 game 8.00 s wall 0.9 s tick 0.005 s status Status.RUNNING running True actors 13
+SRTICK n 180 game 9.00 s wall 1.0 s tick 0.005 s status Status.RUNNING running True actors 13
+SRTICK n 200 game 10.00 s wall 1.1 s tick 0.005 s status Status.RUNNING running True actors 13
+SRTICK n 220 game 11.00 s wall 1.2 s tick 0.005 s status Status.RUNNING running True actors 13
+SRTICK n 240 game 12.00 s wall 1.3 s tick 0.005 s status Status.RUNNING running True actors 13
+SRTICK n 260 game 13.00 s wall 1.4 s tick 0.005 s status Status.RUNNING running True actors 13
+SRTICK n 280 game 14.00 s wall 1.5 s tick 0.005 s status Status.RUNNING running True actors 13
+Nothing to analyze, this scenario has no criteria
+Not all scenario tests were successful
+Destroying ego vehicle 66
+WARNING: attempting to destroy an actor that is already dead: Actor 66 (vehicle.lincoln.mkz_2020) 
+No more scenarios .... Exiting
+SR_EXIT 0

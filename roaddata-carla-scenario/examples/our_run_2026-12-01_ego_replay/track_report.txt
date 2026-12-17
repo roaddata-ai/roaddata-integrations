@@ -1,0 +1,22 @@
+TRACK Bicycle1 {"median_m": 0.0, "p90_m": 0.001, "max_m": 0.001, "height_first_m": 0.02, "height_median_m": 0.02, "height_max_abs_m": 0.02, "init_height_m": [0.01, -0.06], "samples": 290}
+TRACK Bicycle10 {"median_m": 0.0, "p90_m": 0.001, "max_m": 0.001, "height_first_m": 0.02, "height_median_m": 0.02, "height_max_abs_m": 0.02, "init_height_m": [2.5, 2.39], "samples": 290}
+TRACK Bicycle2 {"median_m": 0.0, "p90_m": 0.0, "max_m": 0.001, "height_first_m": 0.02, "height_median_m": 0.02, "height_max_abs_m": 0.02, "init_height_m": [5.0, 4.89], "samples": 290}
+TRACK Bicycle3 {"median_m": 0.0, "p90_m": 0.001, "max_m": 0.001, "height_first_m": 0.02, "height_median_m": 0.02, "height_max_abs_m": 0.02, "init_height_m": [7.5, 7.39], "samples": 290}
+TRACK Bicycle4 {"median_m": 0.0, "p90_m": 0.0, "max_m": 0.001, "height_first_m": 0.02, "height_median_m": 0.02, "height_max_abs_m": 0.02, "init_height_m": [0.0, -0.11], "samples": 290}
+TRACK Ego {"median_m": 0.0, "p90_m": 0.0, "max_m": 0.024, "height_first_m": 0.02, "height_median_m": 0.02, "height_max_abs_m": 0.02, "init_height_m": [-0.0, -0.01], "samples": 290}
+TRACK Motorcycle8 {"median_m": 0.0, "p90_m": 0.0, "max_m": 0.001, "height_first_m": 0.02, "height_median_m": 0.02, "height_max_abs_m": 0.02, "init_height_m": [0.01, -0.06], "samples": 290}
+TRACK Person11 {"median_m": 0.0, "p90_m": 0.0, "max_m": 0.001, "height_first_m": 0.02, "height_median_m": 0.02, "height_max_abs_m": 0.02, "init_height_m": [-0.33, -0.44], "samples": 290}
+TRACK Person5 {"median_m": 0.0, "p90_m": 0.0, "max_m": 0.001, "height_first_m": 0.02, "height_median_m": 0.02, "height_max_abs_m": 0.02, "init_height_m": [-0.33, -0.44], "samples": 290}
+TRACK Person6 {"median_m": 0.0, "p90_m": 0.0, "max_m": 0.001, "height_first_m": 0.02, "height_median_m": 0.02, "height_max_abs_m": 0.02, "init_height_m": [-0.33, -0.44], "samples": 290}
+TRACK Person7 {"median_m": 0.0, "p90_m": 0.0, "max_m": 0.001, "height_first_m": 0.02, "height_median_m": 0.02, "height_max_abs_m": 0.02, "init_height_m": [-0.33, -0.44], "samples": 290}
+TRACK Person9 {"median_m": 0.0, "p90_m": 0.0, "max_m": 0.215, "height_first_m": 0.02, "height_median_m": 0.02, "height_max_abs_m": 0.026, "init_height_m": [0.02, 0.02], "samples": 290}
+TRACK Truck14 {"median_m": 0.0, "p90_m": 0.0, "max_m": 0.0, "height_first_m": 0.02, "height_median_m": 0.02, "height_max_abs_m": 0.02, "init_height_m": [0.07, 0.03], "samples": 290}
+TRACKSUM {"actors": 13, "logged": 13, "t_end": 14.6, "replayed_worst_median_m": 0.0, "replayed_worst_max_m": 0.215, "replayed_worst_height_m": 0.02}
+EGO mode replay body-centre median 0.0 m, p90 0.0 m, max 0.024 m
+CHECK PASS ScenarioRunner exited 0, no traceback
+CHECK PASS ran to the 14.5 s stop trigger
+CHECK PASS all 13 actors spawned and logged
+CHECK PASS replayed road users: body-centre median error <= 0.1 m each
+CHECK PASS replayed road users on the road: |height| <= 0.3 m at the first controlled tick and median
+CHECK PASS Ego replayed: body-centre median error <= 0.1 m
+ALL CHECKS PASS

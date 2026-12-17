@@ -1,0 +1,5 @@
+ROUTE {"route": 335, "held_out": false, "passed": true, "ended_by": ["finished"], "ended_s": 13.1, "min_dist_m": 0.88}
+ROUTE {"route": 506, "held_out": false, "passed": true, "ended_by": ["finished"], "ended_s": 11.6, "min_dist_m": 0.81}
+ROUTE {"route": 10, "held_out": false, "passed": true, "ended_by": ["finished"], "ended_s": 15.0, "min_dist_m": 0.7}
+ROUTE {"route": 105, "held_out": true, "passed": true, "ended_by": ["finished"], "ended_s": 10.6, "min_dist_m": 0.6}
+EVAL {"policy": "crossing_policy.pt", "walker": "h1_flat_walk.pt", "physics": "physx", "passed": 4, "of": 4, "held_out_passed": true, "bar_P_pass": true}

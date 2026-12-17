@@ -1,0 +1,1 @@
+CHECK PASS S5 mean reward first 20 iterations -10.19 -> last 20 1.44 (episode length 80 -> 92, 250 iterations logged)

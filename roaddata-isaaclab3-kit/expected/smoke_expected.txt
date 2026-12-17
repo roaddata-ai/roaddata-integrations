@@ -1,0 +1,11 @@
+# SMOKE_PART=s23
+OBS dim (64, 76)
+CHECK PASS S3 crowd clock step_dt 0.100 s
+CHECK PASS S2 finite obs/rewards over 2000 steps bad steps 0, resets 1625, mean reward -0.173
+CHECK PASS S2 resets happened 1625
+CHECK PASS S3 crowd replay = people_plan max error 0.0000 m
+SMOKE PASS
+# SMOKE_PART=s4
+S4 {"route_m": 21.40273094177246, "best_s": [20.75, 20.75, 20.75, 20.75], "ended_s": [21.3, 21.3, 21.3, 21.3], "fell": [false, false, false, false], "ended_by": [["finished"], ["finished"], ["finished"], ["finished"]]}
+CHECK PASS S4 scripted follower walks route 335 to the end without falling best s [20.8, 20.8, 20.8, 20.8] of 21.4 m
+SMOKE PASS

@@ -1,0 +1,6 @@
+# CROSSING_PHYSICS=newton (Partly tested): P1 policy + the Isaac Lab 2 walker, Newton 1.6.1 MuJoCo-Warp, Isaac Sim not started
+ROUTE {"route": 335, "held_out": false, "passed": true, "ended_by": ["finished"], "ended_s": 13.2, "min_dist_m": 0.68}
+ROUTE {"route": 506, "held_out": false, "passed": true, "ended_by": ["finished"], "ended_s": 12.2, "min_dist_m": 0.99}
+ROUTE {"route": 10, "held_out": false, "passed": false, "ended_by": ["finished"], "ended_s": 15.1, "min_dist_m": 0.19}
+ROUTE {"route": 105, "held_out": true, "passed": true, "ended_by": ["finished"], "ended_s": 11.3, "min_dist_m": 0.5}
+EVAL {"policy": "crossing_policy.pt", "walker": "h1_flat_walk.pt", "physics": "newton", "passed": 3, "of": 4, "held_out_passed": true, "bar_P_pass": true}

@@ -1,0 +1,3 @@
+WALKER legacy https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/IsaacLab/PretrainedCheckpoints/rsl_rl/Isaac-Velocity-Flat-H1-v0/checkpoint.pt | bytes 1058970 | top keys ['infos', 'iter', 'model_state_dict', 'optimizer_state_dict'] | normaliser keys []
+WALKER exported policy/h1_walk_legacy.pt | obs 69 -> actions (1, 19)
+WALKER compare with <live package walker> h1_flat_walk.pt: max |difference| over 4096 random observations = 0 SAME

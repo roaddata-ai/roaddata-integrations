@@ -1,0 +1,416 @@
+[
+ {
+  "episode_index": 0,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 135,
+  "run": "gr00t_ep_10",
+  "hid": 10
+ },
+ {
+  "episode_index": 1,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 104,
+  "run": "gr00t_ep_119",
+  "hid": 119
+ },
+ {
+  "episode_index": 2,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 249,
+  "run": "gr00t_ep_12",
+  "hid": 12
+ },
+ {
+  "episode_index": 3,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 126,
+  "run": "gr00t_ep_129",
+  "hid": 129
+ },
+ {
+  "episode_index": 4,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 87,
+  "run": "gr00t_ep_13",
+  "hid": 13
+ },
+ {
+  "episode_index": 5,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 132,
+  "run": "gr00t_ep_15",
+  "hid": 15
+ },
+ {
+  "episode_index": 6,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 123,
+  "run": "gr00t_ep_155",
+  "hid": 155
+ },
+ {
+  "episode_index": 7,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 125,
+  "run": "gr00t_ep_16",
+  "hid": 16
+ },
+ {
+  "episode_index": 8,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 100,
+  "run": "gr00t_ep_193",
+  "hid": 193
+ },
+ {
+  "episode_index": 9,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 90,
+  "run": "gr00t_ep_207",
+  "hid": 207
+ },
+ {
+  "episode_index": 10,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 79,
+  "run": "gr00t_ep_246",
+  "hid": 246
+ },
+ {
+  "episode_index": 11,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 103,
+  "run": "gr00t_ep_3",
+  "hid": 3
+ },
+ {
+  "episode_index": 12,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 190,
+  "run": "gr00t_ep_335",
+  "hid": 335
+ },
+ {
+  "episode_index": 13,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 128,
+  "run": "gr00t_ep_374",
+  "hid": 374
+ },
+ {
+  "episode_index": 14,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 83,
+  "run": "gr00t_ep_45",
+  "hid": 45
+ },
+ {
+  "episode_index": 15,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 157,
+  "run": "gr00t_ep_506",
+  "hid": 506
+ },
+ {
+  "episode_index": 16,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 106,
+  "run": "gr00t_ep_520",
+  "hid": 520
+ },
+ {
+  "episode_index": 17,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 94,
+  "run": "gr00t_ep_555",
+  "hid": 555
+ },
+ {
+  "episode_index": 18,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 138,
+  "run": "gr00t_ep_595",
+  "hid": 595
+ },
+ {
+  "episode_index": 19,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 110,
+  "run": "gr00t_ep_682",
+  "hid": 682
+ },
+ {
+  "episode_index": 20,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 130,
+  "run": "gr00t_ep_87",
+  "hid": 87
+ },
+ {
+  "episode_index": 21,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 135,
+  "run": "gr00t_rc_10_0",
+  "hid": 10
+ },
+ {
+  "episode_index": 22,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 135,
+  "run": "gr00t_rc_10_5",
+  "hid": 10
+ },
+ {
+  "episode_index": 23,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 104,
+  "run": "gr00t_rc_119_0",
+  "hid": 119
+ },
+ {
+  "episode_index": 24,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 249,
+  "run": "gr00t_rc_12_0",
+  "hid": 12
+ },
+ {
+  "episode_index": 25,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 249,
+  "run": "gr00t_rc_12_1",
+  "hid": 12
+ },
+ {
+  "episode_index": 26,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 249,
+  "run": "gr00t_rc_12_2",
+  "hid": 12
+ },
+ {
+  "episode_index": 27,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 87,
+  "run": "gr00t_rc_13_0",
+  "hid": 13
+ },
+ {
+  "episode_index": 28,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 87,
+  "run": "gr00t_rc_13_5",
+  "hid": 13
+ },
+ {
+  "episode_index": 29,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 87,
+  "run": "gr00t_rc_13_7",
+  "hid": 13
+ },
+ {
+  "episode_index": 30,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 123,
+  "run": "gr00t_rc_155_5",
+  "hid": 155
+ },
+ {
+  "episode_index": 31,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 132,
+  "run": "gr00t_rc_15_0",
+  "hid": 15
+ },
+ {
+  "episode_index": 32,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 125,
+  "run": "gr00t_rc_16_7",
+  "hid": 16
+ },
+ {
+  "episode_index": 33,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 100,
+  "run": "gr00t_rc_193_0",
+  "hid": 193
+ },
+ {
+  "episode_index": 34,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 90,
+  "run": "gr00t_rc_207_5",
+  "hid": 207
+ },
+ {
+  "episode_index": 35,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 79,
+  "run": "gr00t_rc_246_5",
+  "hid": 246
+ },
+ {
+  "episode_index": 36,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 190,
+  "run": "gr00t_rc_335_1",
+  "hid": 335
+ },
+ {
+  "episode_index": 37,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 190,
+  "run": "gr00t_rc_335_2",
+  "hid": 335
+ },
+ {
+  "episode_index": 38,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 190,
+  "run": "gr00t_rc_335_5",
+  "hid": 335
+ },
+ {
+  "episode_index": 39,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 128,
+  "run": "gr00t_rc_374_0",
+  "hid": 374
+ },
+ {
+  "episode_index": 40,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 103,
+  "run": "gr00t_rc_3_0",
+  "hid": 3
+ },
+ {
+  "episode_index": 41,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 83,
+  "run": "gr00t_rc_45_0",
+  "hid": 45
+ },
+ {
+  "episode_index": 42,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 157,
+  "run": "gr00t_rc_506_5",
+  "hid": 506
+ },
+ {
+  "episode_index": 43,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 106,
+  "run": "gr00t_rc_520_0",
+  "hid": 520
+ },
+ {
+  "episode_index": 44,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 94,
+  "run": "gr00t_rc_555_0",
+  "hid": 555
+ },
+ {
+  "episode_index": 45,
+  "tasks": [
+   "walk across the crosswalk with the crowd, following the route"
+  ],
+  "length": 130,
+  "run": "gr00t_rc_87_7",
+  "hid": 87
+ }
+]

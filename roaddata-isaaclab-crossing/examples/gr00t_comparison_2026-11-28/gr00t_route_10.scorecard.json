@@ -1,0 +1,16 @@
+{
+ "route": 10,
+ "route_m": 13.17,
+ "finished_m": 13.08,
+ "finished": true,
+ "fell": false,
+ "closest_wall_m": 3.94,
+ "closest_person_m": 0.06,
+ "off_route_mean_m": 0.35,
+ "off_route_max_m": 1.85,
+ "max_behind_pedestrian_m": 3.69,
+ "mean_speed_mps": 0.57,
+ "frames": 236,
+ "fps": 12,
+ "crowd_steps_aside": false
+}

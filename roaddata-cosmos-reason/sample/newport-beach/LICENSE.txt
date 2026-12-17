@@ -1,0 +1,42 @@
+RoadData.AI Sample Data Evaluation Licence
+==========================================
+
+SAMPLE TERMS: a plain-English draft dated 12 November 2026, subject to legal review. The
+current version is at https://catalog.roaddata.ai/terms.html
+
+This licence covers the sample data you download from catalog.roaddata.ai (also reachable at
+demo.roaddata.ai): videos, images, tracks, telemetry, scenarios, maps, tables and their
+documentation (together, "the sample data").
+
+You may
+-------
+- Download the sample data free of charge.
+- Use, copy and modify it within your organisation to evaluate and test it, for example in your
+  own models, simulators and tools.
+
+You may not
+-----------
+- Redistribute, share, sell, sublicense or publish the sample data, in whole or in part, or
+  anything that reproduces it, such as video frames or clips.
+- Use it beyond evaluation and testing, including in a product or service, without a commercial
+  licence from us.
+- Try to identify any person or vehicle in it, or combine it with other data to do so. Faces and
+  licence plates in the video are blurred; if any plate is still legible, do not read, record
+  or look up plates.
+
+No warranty
+-----------
+The sample data is provided "as is", without warranty of any kind, including accuracy,
+completeness and fitness for a particular purpose. Positions, labels and measurements are
+estimates. To the extent the law allows, RoadData.AI is not liable for any loss arising from
+its use.
+
+If you break these terms
+------------------------
+Your permission to use the sample data ends automatically, and you must delete it.
+
+Commercial licensing
+--------------------
+Full datasets, other places and commercial use: https://roaddata.ai/contact/
+
+© 2026 RoadData.AI. All rights reserved, except as granted above.

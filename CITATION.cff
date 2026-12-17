@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these packages, please cite them as below."
+title: "RoadData.AI integrations: real street events packaged for simulation and robotics tools"
+type: software
+authors:
+  - name: "RoadData.AI"
+    website: "https://catalog.roaddata.ai/"
+repository-code: "https://github.com/roaddata-ai/roaddata-integrations"
+url: "https://catalog.roaddata.ai/sample-lab/"
+license-url: "https://catalog.roaddata.ai/terms.html"
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - autonomous driving
+  - physical AI
+  - robotics
+  - simulation
+  - CARLA
+  - Isaac Lab
+  - OpenSCENARIO
+  - ROS 2

@@ -5,6 +5,7 @@ type: software
 authors:
   - name: "RoadData.AI"
     website: "https://catalog.roaddata.ai/"
+doi: "10.5281/zenodo.25337043"
 repository-code: "https://github.com/roaddata-ai/roaddata-integrations"
 url: "https://catalog.roaddata.ai/sample-lab/"
 license-url: "https://catalog.roaddata.ai/terms.html"

@@ -1,5 +1,7 @@
 # RoadData.AI integrations
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25337043.svg)](https://doi.org/10.5281/zenodo.25337043)
+
 Real street events from [RoadData.AI](https://catalog.roaddata.ai/?utm_source=github&utm_medium=repo&utm_campaign=roaddata-integrations) dashcam video, packaged for driving and robot simulators and models: CARLA, NVIDIA Isaac Sim, Isaac Lab, GR00T and Cosmos-Reason, and ROS 2 (Robot Operating System 2). Each package has a check you can run on a laptop, the steps we ran, and the limitations we found.
 
 The status of every step is kept on the catalog's [Sample Lab](https://catalog.roaddata.ai/sample-lab/?utm_source=github&utm_medium=repo&utm_campaign=roaddata-integrations) page, with the date and the machine each step ran on. The table below copies it.
@@ -23,6 +25,10 @@ The status of every step is kept on the catalog's [Sample Lab](https://catalog.r
 
 - Notebooks that read our free samples with plain Python: [roaddata-samples](https://github.com/roaddata-ai/roaddata-samples)
 - Full collections, other places and commercial licenses: [catalog.roaddata.ai](https://catalog.roaddata.ai/?utm_source=github&utm_medium=repo&utm_campaign=roaddata-integrations) · [contact us](https://roaddata.ai/contact/?topic=github)
+
+## Cite
+
+Archived on Zenodo: [doi.org/10.5281/zenodo.25337043](https://doi.org/10.5281/zenodo.25337043) (all versions). GitHub's "Cite this repository" button gives the citation from [CITATION.cff](CITATION.cff).
 
 ## License
 

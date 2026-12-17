@@ -1,0 +1,10 @@
+# Evaluation routes (pedestrian track ids in crossing_nav_data.npz), Grove St at Newark Ave, Jersey City; exact crowd replay.
+# 335, 506, 10 = the three documented routes (in training); 105 = held out from training, chosen before training by a fixed rule:
+# the busiest route of 12 m or more that is not one of the documented routes.
+# Pass rule per route: finish (s >= route length - 0.6 m), no fall, never closer than 0.5 m to anyone (people and the car).
+# Bar: at least 3 of 4 pass, held-out 105 included.
+route  length_m  role
+335    21.4      documented, training
+506    17.5      documented, training
+10     13.2      documented, training
+105    12.4      held out

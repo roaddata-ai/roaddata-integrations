@@ -1,0 +1,26 @@
+== STAGE export
+WALKER checkpoint: /pack/scripts/.pretrained_checkpoints/rsl_rl/Isaac-Velocity-Flat-H1-v0/checkpoint.pt
+WALKER exported /pack/policy/h1_flat_walk.pt | obs 69 -> actions (1, 19)
+== STAGE smoke
+CHECK PASS S3 crowd clock step_dt 0.100 s
+CHECK PASS S2 finite obs/rewards over 2000 steps bad steps 0, resets 1645, mean reward -0.176
+CHECK PASS S2 resets happened 1645
+CHECK PASS S3 crowd replay = people_plan max error 0.0000 m
+SMOKE PASS
+PROGRESS S4 step 0 elapsed 7 s best_s [0.0, 0.0, 0.0, 0.0]
+PROGRESS S4 step 40 elapsed 10 s best_s [3.5, 3.5, 3.5, 3.5]
+PROGRESS S4 step 80 elapsed 12 s best_s [7.5, 7.5, 7.5, 7.5]
+PROGRESS S4 step 120 elapsed 14 s best_s [11.5, 11.5, 11.5, 11.5]
+PROGRESS S4 step 160 elapsed 16 s best_s [15.5, 15.5, 15.5, 15.5]
+PROGRESS S4 step 200 elapsed 18 s best_s [19.2, 19.2, 19.2, 19.2]
+PROGRESS S4 step 240 elapsed 21 s best_s [20.8, 20.8, 20.8, 20.8]
+PROGRESS S4 step 280 elapsed 23 s best_s [20.8, 20.8, 20.8, 20.8]
+S4 {"route_m": 21.40273094177246, "best_s": [20.75, 20.75, 20.75, 20.75], "ended_s": [21.400000000000002, 21.400000000000002, 21.400000000000002, 21.400000000000002], "fell": [false, false, false, false], "ended_by": [["finished"], ["finished"], ["finished"], ["finished"]]}
+CHECK PASS S4 scripted follower walks route 335 to the end without falling best s [20.8, 20.8, 20.8, 20.8] of 21.4 m
+SMOKE PASS
+== STAGE eval
+ROUTE {"route": 335, "held_out": false, "passed": true, "ended_by": ["finished"], "ended_s": 13.0, "min_dist_m": 0.86}
+ROUTE {"route": 506, "held_out": false, "passed": true, "ended_by": ["finished"], "ended_s": 11.8, "min_dist_m": 1.03}
+ROUTE {"route": 10, "held_out": false, "passed": true, "ended_by": ["finished"], "ended_s": 15.0, "min_dist_m": 0.72}
+ROUTE {"route": 105, "held_out": true, "passed": true, "ended_by": ["finished"], "ended_s": 12.8, "min_dist_m": 0.56}
+EVAL {"policy": "/pack/policy/crossing_policy.pt", "passed": 4, "of": 4, "held_out_passed": true, "bar_P_pass": true, "wall_s": 8}

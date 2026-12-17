@@ -1,0 +1,12 @@
+[crossing] routes for this env: [335] (held-out 105)
+PROGRESS S4 step 0 elapsed 34 s best_s [0.0, 0.0, 0.0, 0.0]
+PROGRESS S4 step 40 elapsed 36 s best_s [3.5, 3.5, 3.5, 3.5]
+PROGRESS S4 step 80 elapsed 38 s best_s [7.5, 7.5, 7.5, 7.5]
+PROGRESS S4 step 120 elapsed 41 s best_s [11.5, 11.5, 11.5, 11.5]
+PROGRESS S4 step 160 elapsed 43 s best_s [15.5, 15.5, 15.5, 15.5]
+PROGRESS S4 step 200 elapsed 45 s best_s [19.2, 19.2, 19.2, 19.2]
+PROGRESS S4 step 240 elapsed 47 s best_s [20.8, 20.8, 20.8, 20.8]
+PROGRESS S4 step 280 elapsed 49 s best_s [20.8, 20.8, 20.8, 20.8]
+S4 {"route_m": 21.40273094177246, "best_s": [20.75, 20.75, 20.75, 20.75], "ended_s": [21.400000000000002, 21.400000000000002, 21.400000000000002, 21.400000000000002], "fell": [false, false, false, false], "ended_by": [["finished"], ["finished"], ["finished"], ["finished"]]}
+CHECK PASS S4 scripted follower walks route 335 to the end without falling best s [20.8, 20.8, 20.8, 20.8] of 21.4 m
+SMOKE PASS

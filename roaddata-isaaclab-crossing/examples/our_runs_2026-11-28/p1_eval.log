@@ -1,0 +1,6 @@
+[crossing] routes for this env: [335, 506, 10, 105] (held-out 105)
+ROUTE {"route": 335, "held_out": false, "passed": true, "ended_by": ["finished"], "ended_s": 13.0, "min_dist_m": 0.86}
+ROUTE {"route": 506, "held_out": false, "passed": true, "ended_by": ["finished"], "ended_s": 11.8, "min_dist_m": 1.03}
+ROUTE {"route": 10, "held_out": false, "passed": true, "ended_by": ["finished"], "ended_s": 15.0, "min_dist_m": 0.72}
+ROUTE {"route": 105, "held_out": true, "passed": true, "ended_by": ["finished"], "ended_s": 12.8, "min_dist_m": 0.56}
+EVAL {"policy": "/tmp/w/train_log/exported/crossing_policy.pt", "passed": 4, "of": 4, "held_out_passed": true, "bar_P_pass": true, "wall_s": 9}

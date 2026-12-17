@@ -1,0 +1,6 @@
+[crossing] routes for this env: [10, 12, 16, 3, 15, 87, 129, 155, 193, 333, 506, 520, 555, 595, 639, 682, 335] (held-out 105)
+OBS dim torch.Size([64, 76])
+CHECK PASS S3 crowd clock step_dt 0.100 s
+CHECK PASS S2 finite obs/rewards over 2000 steps bad steps 0, resets 1653, mean reward -0.175
+CHECK PASS S2 resets happened 1653
+CHECK PASS S3 crowd replay = people_plan max error 0.0000 m
